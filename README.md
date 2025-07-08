@@ -55,7 +55,7 @@ Ini adalah beberapa teknologi yang sedang dan telah saya pelajari. Saya selalu b
 ### 🌱 **Apa yang Sedang Saya Kerjakan?**
 
 * **Membangun Fondasi:** Saat ini saya fokus memperkuat pemahaman dasar-dasar ilmu komputer dan algoritma.
-* **Proyek Pribadi:** Sedang mengerjakan sebuah **[Nama Proyek Anda, misal: Aplikasi Catatan Pribadi]** untuk mengaplikasikan apa yang telah saya pelajari.
+* **Proyek Pribadi:** Sedang mengerjakan sebuah **[VORCRAFT] [Aplikasi Pribadi]** untuk mengaplikasikan apa yang telah saya pelajari.
 * **Terbuka untuk Kolaborasi:** Saya aktif mencari proyek *open-source* atau tim untuk bergabung. Jika Anda punya ide menarik, jangan ragu untuk menghubungi saya!
 
 ---
