@@ -1,0 +1,116 @@
+# Knowledge Base - CRM Suite
+
+## Produk dan Layanan
+
+### CRM Pro
+- Software manajemen pelanggan dengan fitur lengkap untuk bisnis menengah dan besar
+- Harga: Rp 5.000.000/tahun
+- Fitur: Pipeline management, lead scoring, automation workflow, reporting dashboard
+- Cocok untuk: Perusahaan dengan 50-500 karyawan
+- Trial: 30 hari gratis
+
+### CRM Starter
+- Paket dasar untuk UKM yang baru memulai digitalisasi
+- Harga: Rp 1.500.000/tahun
+- Fitur: Contact management, basic reporting, email integration
+- Cocok untuk: Startup dan UKM dengan 5-50 karyawan
+- Trial: 14 hari gratis
+
+### Marketing Automation
+- Tool otomasi email marketing dan campaign management
+- Harga: Rp 3.000.000/tahun
+- Fitur: Email campaign, auto-responder, segmentation, A/B testing
+- Integrasi: Mailchimp, SendGrid, WhatsApp Business
+- ROI: Rata-rata peningkatan conversion 35%
+
+### Analytics Dashboard
+- Dashboard analitik real-time untuk monitoring bisnis
+- Harga: Rp 2.000.000/tahun
+- Fitur: Real-time reporting, custom metrics, data visualization
+- Integrasi: Google Analytics, Facebook Ads, Instagram Business
+- Update: Data refresh setiap 5 menit
+
+## Fitur Umum Semua Paket
+
+### Integrasi
+- E-commerce: Shopify, WooCommerce, Tokopedia, Shopee
+- Payment: Midtrans, Xendit, GoPay, OVO
+- Communication: WhatsApp Business API, Telegram, Line
+- Email: Gmail, Outlook, Yahoo
+
+### Support dan Training
+- Customer support 24/7 via chat, email, dan phone
+- Training gratis untuk semua paket (online dan offline)
+- Dokumentasi lengkap dalam Bahasa Indonesia
+- Video tutorial step-by-step
+- Dedicated account manager untuk paket Pro
+
+### Keamanan
+- SSL encryption untuk semua transaksi
+- Data backup otomatis setiap hari
+- Compliance: ISO 27001, PCI-DSS
+- Server di Indonesia (Jakarta dan Surabaya)
+- GDPR compliant
+
+## Paket Enterprise
+
+### Custom Development
+- Tersedia untuk perusahaan besar dengan kebutuhan khusus
+- Harga: Mulai dari Rp 50.000.000 (konsultasi gratis)
+- Fitur: Custom module, dedicated server, white-label option
+- SLA: 99.9% uptime guarantee
+- Support: 24/7 dedicated team
+
+## Promo dan Diskon
+
+### Promo Terbaru
+- Diskon 20% untuk pembayaran tahunan di muka
+- Diskon 30% untuk bundle 2 produk atau lebih
+- Diskon 15% untuk referral (per customer baru)
+- Free upgrade ke paket Pro untuk 100 pelanggan pertama bulan ini
+
+### Program Loyalitas
+- Point reward untuk setiap pembelian
+- Cashback 10% untuk renewal
+- Early access ke fitur baru
+- Undangan ke exclusive workshop dan webinar
+
+## Kontak dan Informasi
+
+### Sales Team
+- Email: sales@crmsuite.com
+- WhatsApp: +62 812-3456-7890
+- Telepon: (021) 1234-5678
+- Jam operasional: Senin-Jumat 09:00-18:00, Sabtu 09:00-15:00
+
+### Technical Support
+- Email: support@crmsuite.com
+- WhatsApp: +62 813-7654-3210
+- Live chat: Tersedia di website 24/7
+- Ticketing system: support.crmsuite.com
+
+### Alamat Kantor
+- Head Office: Jakarta - Jl. Sudirman No. 123, Jakarta Selatan 12190
+- Branch Office: Surabaya - Jl. HR Muhammad No. 45, Surabaya 60264
+- Website: www.crmsuite.com
+- Social Media: @CRMSuite (Instagram, Facebook, LinkedIn)
+
+## FAQ
+
+### Tentang Pembayaran
+- Metode pembayaran: Transfer bank, credit card, GoPay, OVO
+- Cicilan: Tersedia untuk paket Pro (3-12 bulan)
+- Refund policy: 30 hari money-back guarantee
+- Invoice: Otomatis via email setelah pembayaran
+
+### Tentang Implementasi
+- Setup time: 1-3 hari kerja
+- Data migration: Gratis untuk semua paket
+- Training: 2-4 sesi @ 2 jam
+- Go-live support: Full support 2 minggu pertama
+
+### Tentang Kontrak
+- Minimum kontrak: 1 tahun
+- Renewal: Otomatis dengan notifikasi 30 hari sebelumnya
+- Cancellation: 30 hari notice period
+- Data export: Tersedia kapan saja dalam format CSV/Excel
